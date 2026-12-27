@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "cityImage": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/city1.webp",
   "places": [
     {
@@ -14,7 +14,7 @@
     {
       "title": "Проверяем видео",
       "date": "2026-12-27T12:30:02",
-      "body": "Тестовая новость с видеороликом.",
+      "body": "Как работает скроллинг и воспроизведение ролика.",
       "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/news3.webp",
       "video": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
     },
@@ -23,6 +23,12 @@
       "date": "2026-12-27T12:00:17",
       "body": "Почти готово, но нужно ещё потерпеть",
       "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/news2.webp"
+    },
+    {
+      "title": "Первая новость ЧеВау",
+      "date": "2026-12-26T10:00:00",
+      "body": "Приложение запущено! Это наша первая новость.",
+      "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/1600x1600.webp"
     }
   ]
 }
