@@ -21,6 +21,12 @@
       "date": "2026-12-27",
       "body": "Почти готово, но нужно ещё потерпеть",
       "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/news2.webp"
+          },
+    {
+      "title": "Проверяем",
+      "date": "2026-12-27",
+      "body": "Как работает скролинг",
+      "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/news3.webp"
     }
   ]
 }
