@@ -1,15 +1,7 @@
 {
   "version": 6,
   "cityImage": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/city1.webp",
-  "places": [
-    {
-      "name": "Главная площадь",
-      "lat": 55.7558,
-      "lon": 37.6173,
-      "description": "Центр города",
-      "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/1600x1600.webp"
-    }
-  ],
+  "places": [],
   "news": [
     {
       "title": "Проверяем видео",
