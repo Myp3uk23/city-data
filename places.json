@@ -1,32 +1,28 @@
 {
-"version": 3,
-"places": [
-{
-"name": "Главная площадь",
-"lat": 55.7558,
-"lon": 37.6173,
-"description": "Центр города",
-"image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/1600x1600.webp"
-}
-],
-"news": [
-{
-"title": "Первая новость ЧеВау",
-"date": "2026-12-26T10:00:00",
-"body": "Приложение запущено! Это наша первая новость.",
-"image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/1600x1600.webp"
-},
-{
-"title": "Приложение ещё в разработке",
-"date": "2026-12-27T12:00:17",
-"body": "Почти готово, но нужно ещё потерпеть",
-"image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/news2.webp"
-},
-{
-"title": "Проверяем",
-"date": "2026-12-27T12:30:02",
-"body": "Как работает скролинг",
-"image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/news3.webp"
-}
-]
+  "version": 4,
+  "cityImage": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/1600x1600.webp",
+  "places": [
+    {
+      "name": "Главная площадь",
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "description": "Центр города",
+      "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/1600x1600.webp"
+    }
+  ],
+  "news": [
+    {
+      "title": "Проверяем видео",
+      "date": "2026-12-27T12:30:02",
+      "body": "Тестовая новость с видеороликом.",
+      "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/news3.webp",
+      "video": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/clip.mp4"
+    },
+    {
+      "title": "Приложение ещё в разработке",
+      "date": "2026-12-27T12:00:17",
+      "body": "Почти готово, но нужно ещё потерпеть",
+      "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/news2.webp"
+    }
+  ]
 }
