@@ -1,12 +1,12 @@
 {
-  "version": 2,
+  "version": 3,
   "places": [
     {
       "name": "Главная площадь",
       "lat": 55.7558,
       "lon": 37.6173,
       "description": "Центр города",
-      "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/1600x1600.webp"
+      "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/1600x1600.webp"
     }
   ],
   "news": [
@@ -14,7 +14,13 @@
       "title": "Первая новость ЧеВау",
       "date": "2026-12-26",
       "body": "Приложение запущено! Это наша первая новость.",
-      "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/1600x1600.webp"
+      "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/1600x1600.webp"
+    },
+    {
+      "title": "Открылся новый сквер",
+      "date": "2026-12-27",
+      "body": "В городе благоустроили сквер рядом с главной площадью. Приходите гулять!",
+      "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/news2.webp"
     }
   ]
 }
