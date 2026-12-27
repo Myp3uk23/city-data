@@ -13,7 +13,7 @@
   "news": [
     {
       "title": "Проверяем видео",
-      "date": "2026-12-27",
+      "date": "2026-12-27T11:34",
       "body": "Как работает скроллинг и воспроизведение ролика.",
       "video": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
     },
