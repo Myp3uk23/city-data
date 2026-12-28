@@ -1,8 +1,14 @@
 {
-  "version": 6,
+  "version": 7,
   "cityImage": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/city1.webp",
   "places": [],
   "news": [
+    {
+      "title": "Тест",
+      "date": "2026-12-28T19:21:44",
+      "body": "Тест1",
+      "image": "https://get.wallhere.com/photo/boat-mountains-lake-water-horizon-1807933.jpg"
+    },
     {
       "title": "Проверяем видео",
       "date": "2026-12-27T11:34",
