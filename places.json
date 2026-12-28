@@ -1,8 +1,14 @@
 {
-  "version": 7,
+  "version": 8,
   "cityImage": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/city1.webp",
   "places": [],
   "news": [
+    {
+      "title": "Тест2",
+      "date": "2026-12-28T20:08:57",
+      "body": "тест2",
+      "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/img_1798481335083.jpg"
+    },
     {
       "title": "Тест",
       "date": "2026-12-28T19:21:44",
