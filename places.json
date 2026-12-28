@@ -1,8 +1,14 @@
 {
-  "version": 9,
+  "version": 10,
   "cityImage": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/city1.webp",
   "places": [],
   "news": [
+    {
+      "title": "Новость века",
+      "date": "2026-12-28T21:53:49",
+      "body": "ну в общем девять тысяч конвертов, ровно выход на сумму по карте. Обычно ходят по мандарину, или нет это вопрос.",
+      "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/img_1798487628000.jpg"
+    },
     {
       "title": "тест3",
       "date": "2026-12-28T20:45:53",
