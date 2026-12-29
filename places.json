@@ -1,8 +1,14 @@
 {
-  "version": 11,
+  "version": 12,
   "cityImage": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/city1.webp",
   "places": [],
   "news": [
+    {
+      "title": "тест обновки",
+      "date": "2026-12-29T19:39:24",
+      "body": "нажми на новость и свайпай в стороны",
+      "image": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/img_1798565961772.jpg"
+    },
     {
       "title": "Доброго утра тем кто читает! ☕",
       "date": "2026-12-29T08:10:33",
