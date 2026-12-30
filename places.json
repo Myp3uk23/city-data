@@ -4,12 +4,6 @@
   "places": [],
   "news": [
     {
-      "title": "Test",
-      "date": "2026-12-30T08:19:25",
-      "body": "Video test. Ещё один тест и с лентой закончили.",
-      "video": "https://github.com/Myp3uk23/city-data/blob/3fc79b750c0cf24919a9db45106b3d57a54522c4/news/diver_tests_air_supply.mp4"
-    },
-    {
       "title": "тест обновки",
       "date": "2026-12-29T19:39:24",
       "body": "нажми на новость и свайпай в стороны",
