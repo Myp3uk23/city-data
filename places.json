@@ -1,8 +1,17 @@
 {
-  "version": 14,
+  "version": 15,
   "cityImage": "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/city1.webp",
   "places": [],
   "news": [
+    {
+      "title": "Test (2027)",
+      "date": "2027-01-02T12:42:28",
+      "body": "С новым 🎄",
+      "images": [
+        "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/img_1798886544464_0.jpg",
+        "https://raw.githubusercontent.com/Myp3uk23/city-data/main/news/img_1798886546407_1.jpg"
+      ]
+    },
     {
       "title": "Test",
       "date": "2026-12-30T08:26:13",
